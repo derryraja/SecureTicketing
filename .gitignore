@@ -1,0 +1,29 @@
+# Keys and runtime state – never commit
+.sttix/
+*.pem
+*.key
+*.secret
+tickets/
+audit.log
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+coverage.xml
+htmlcov/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
