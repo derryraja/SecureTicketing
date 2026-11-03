@@ -23,7 +23,7 @@ It implements the controls typically required of transit QR ticketing specificat
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/SecureTicketing.git
+git clone https://github.com/derryraja/SecureTicketing.git
 cd SecureTicketing
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
