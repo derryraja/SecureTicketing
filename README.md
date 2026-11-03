@@ -170,10 +170,10 @@ This is the first stage of a larger AFC security portfolio.
 
 - [x] **v0.1** Ticket format, crypto, PKI, issuer, offline gate, CLI
 - [x] **v0.2** Attack suite (24 attacks), property-based fuzzing, threat model
-- [ ] **v0.3** Signed revocation lists distributed to gates; key rotation walkthrough
-- [ ] **v0.4** Web demo: phone displays the QR, laptop webcam acts as the gate
+- [ ] **v0.4** Web demo: phone displays a rotating QR, laptop webcam acts as the gate
 - [ ] **v1.0** Acquiring API for bank-card / open-loop payments with tokenisation (PCI DSS v4.0.1-aligned)
-- [ ] **v1.1** Card-number (PAN) discovery scanner for PCI scoping
+- [ ] **v1.1** Signed revocation lists distributed to gates; key rotation and certificate renewal
+- [ ] **v1.2** Card-number (PAN) discovery scanner for PCI scoping
 - [ ] **v2.0** Containerised AFC lab: gates, station server, back office, network segmentation and centralised logging
 
 ## Disclaimer

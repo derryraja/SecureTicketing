@@ -60,8 +60,8 @@
 | Signing key theft from the issuer | Keep signing keys in an HSM; issue short-lived operator certificates; revoke on suspicion |
 | Symmetric key extraction from a gate | Expected (see ADR-1). Use secure elements in gates and rotate key generations regularly |
 | Offline gate with no station link | Passback can only be enforced on that gate. Mitigate with short validity windows, frequent sync, and back-office reconciliation that flags tickets seen at two places |
-| Revocation list freshness | Gates only know revocations they have received. v0.3 adds signed, versioned revocation lists |
-| Screenshot used *before* the original | Whoever scans first wins. Dynamic or rotating QR codes (time-based) are a known mitigation; see roadmap |
+| Revocation list freshness | Gates only know revocations they have received. v1.1 adds signed, versioned revocation lists |
+| Screenshot used *before* the original | Whoever scans first wins. Dynamic or rotating QR codes (time-based) are a known mitigation, planned for v0.4 |
 | Clock manipulation on a gate | Gates should take time from a trusted source; skew tolerance is deliberately small (120 s) |
 | ECDSA signature malleability | An ECDSA signature can be rewritten into a second valid form. Harmless here because ticket identity is the signed `ticket_id`, never the signature bytes |
 | Demo keys on disk | `.sttix/` is git-ignored and owner-readable only, but keys are unencrypted. Acceptable for a demo only |
